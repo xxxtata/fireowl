@@ -77,13 +77,13 @@
   <meta name="route-pattern" content="/:user_id/:repository/raw/*name(/*path)" data-turbo-transient>
   <meta name="route-controller" content="blob" data-turbo-transient>
   <meta name="route-action" content="raw" data-turbo-transient>
-  <meta name="fetch-nonce" content="v2:99194693-8fbf-35fb-d307-62898dfb102a">
+  <meta name="fetch-nonce" content="v2:07ba9818-44b3-a4c6-37ac-06bd3e6f2b5f">
 
     
   <meta name="current-catalog-service-hash" content="f3abb0cc802f3d7b95fc8762b94bdcb13bf39634c40c357301c4aa1d67a256fb">
 
 
-  <meta name="request-id" content="0849:17F977:1E9E7A9:237397D:6B2EAA1C" data-turbo-transient="true" /><meta name="html-safe-nonce" content="e3554a2887aed5e0c7415301bfd2092044fa2a35b57374d5cf73fbb11a3e6ec5" data-turbo-transient="true" /><meta name="visitor-payload" content="eyJyZWZlcnJlciI6bnVsbCwicmVxdWVzdF9pZCI6IjA4NDk6MTdGOTc3OjFFOUU3QTk6MjM3Mzk3RDo2QjJFQUExQyIsInZpc2l0b3JfaWQiOiIxMzUyMjgyNTE1MjExOTg3NDg0IiwicmVnaW9uX2VkZ2UiOiJpYWQiLCJyZWdpb25fcmVuZGVyIjoiZWFzdHVzMyJ9" data-turbo-transient="true" /><meta name="visitor-hmac" content="36dad689ebcc4d330748c92cddd9e6291df62464b09e8db09809484fea14a067" data-turbo-transient="true" />
+  <meta name="request-id" content="3A01:3ED8BF:45C318B:692E4D0:6B2EEA31" data-turbo-transient="true" /><meta name="html-safe-nonce" content="982f1c8504005537916d3d6672945b2b2910f8271d689351f4b02a006e66f617" data-turbo-transient="true" /><meta name="visitor-payload" content="eyJyZWZlcnJlciI6bnVsbCwicmVxdWVzdF9pZCI6IjNBMDE6M0VEOEJGOjQ1QzMxOEI6NjkyRTREMDo2QjJFRUEzMSIsInZpc2l0b3JfaWQiOiIxNDk1MTk3MDc1MjQ1MDM0MDMzIiwicmVnaW9uX2VkZ2UiOiJjZW50cmFsdXMiLCJyZWdpb25fcmVuZGVyIjoiZWFzdHVzMyJ9" data-turbo-transient="true" /><meta name="visitor-hmac" content="9db985c6927d07c03e64f1dcd5be14c3b8d025dad0db09328154a3042aa1f3f6" data-turbo-transient="true" />
 
 
 
@@ -280,10 +280,10 @@
           <span class="js-stale-session-flash-signed-out" hidden>You signed out in another tab or window. <a class="Link--inTextBlock" href="">Reload</a> to refresh your session.</span>
           <span class="js-stale-session-flash-switched" hidden>You switched accounts on another tab or window. <a class="Link--inTextBlock" href="">Reload</a> to refresh your session.</span>
 
-    <button id="icon-button-e5ca3b13-83f9-438a-9a7d-1bb516b2b4bc" aria-labelledby="tooltip-1d6293a3-128d-4153-9f39-226c23f80989" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--medium flash-close js-flash-close">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-x Button-visual">
+    <button id="icon-button-e0688a29-0357-4a79-bbcb-f01161ef064d" aria-labelledby="tooltip-d3d6650d-cb80-48f5-b679-e7145783cc5a" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--medium flash-close js-flash-close">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-x Button-visual">
     <path d="M3.72 3.72a.75.75 0 0 1 1.06 0L8 6.94l3.22-3.22a.749.749 0 0 1 1.275.326.749.749 0 0 1-.215.734L9.06 8l3.22 3.22a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L8 9.06l-3.22 3.22a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042L6.94 8 3.72 4.78a.75.75 0 0 1 0-1.06Z"></path>
 </svg>
-</button><tool-tip id="tooltip-1d6293a3-128d-4153-9f39-226c23f80989" for="icon-button-e5ca3b13-83f9-438a-9a7d-1bb516b2b4bc" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Dismiss alert</tool-tip>
+</button><tool-tip id="tooltip-d3d6650d-cb80-48f5-b679-e7145783cc5a" for="icon-button-e0688a29-0357-4a79-bbcb-f01161ef064d" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Dismiss alert</tool-tip>
 
 
   
@@ -410,7 +410,7 @@
     <ghcc-consent id="ghcc" class="position-fixed bottom-0 left-0" style="z-index: 999999"
       data-locale="en"
       data-initial-cookie-consent-allowed=""
-      data-cookie-consent-required="true"
+      data-cookie-consent-required="false"
     ></ghcc-consent>
 
 
