@@ -77,13 +77,13 @@
   <meta name="route-pattern" content="/:user_id/:repository/raw/*name(/*path)" data-turbo-transient>
   <meta name="route-controller" content="blob" data-turbo-transient>
   <meta name="route-action" content="raw" data-turbo-transient>
-  <meta name="fetch-nonce" content="v2:f92d1ef2-c62c-425b-4d36-34d6fbbaf6fe">
+  <meta name="fetch-nonce" content="v2:0bb6ba01-442e-3663-7c76-9a3f20762d10">
 
     
   <meta name="current-catalog-service-hash" content="f3abb0cc802f3d7b95fc8762b94bdcb13bf39634c40c357301c4aa1d67a256fb">
 
 
-  <meta name="request-id" content="9809:A761:20650E6:2570C7D:6B38727F" data-turbo-transient="true" /><meta name="html-safe-nonce" content="feb0028655137565647d3e272b137072ce243e7343a06695b5a59e2270b087db" data-turbo-transient="true" /><meta name="visitor-payload" content="eyJyZWZlcnJlciI6bnVsbCwicmVxdWVzdF9pZCI6Ijk4MDk6QTc2MToyMDY1MEU2OjI1NzBDN0Q6NkIzODcyN0YiLCJ2aXNpdG9yX2lkIjoiMzMwMjE1ODU0MDQ0NDU2MjA0NyIsInJlZ2lvbl9lZGdlIjoiaWFkIiwicmVnaW9uX3JlbmRlciI6ImVhc3R1czMifQ==" data-turbo-transient="true" /><meta name="visitor-hmac" content="f37bec23a14498ed163a277e268f70339a53d3296677a654ab12245c4fb065fc" data-turbo-transient="true" />
+  <meta name="request-id" content="1C51:1A1956:21711E4:278C564:6B38D761" data-turbo-transient="true" /><meta name="html-safe-nonce" content="9ee0bb486a4399b6519d5ca5de617c97b5f7a1048467b563dc50c71e819bd87f" data-turbo-transient="true" /><meta name="visitor-payload" content="eyJyZWZlcnJlciI6bnVsbCwicmVxdWVzdF9pZCI6IjFDNTE6MUExOTU2OjIxNzExRTQ6Mjc4QzU2NDo2QjM4RDc2MSIsInZpc2l0b3JfaWQiOiI5MDc0NDk4Njc1MzUzOTAwODk3IiwicmVnaW9uX2VkZ2UiOiJpYWQiLCJyZWdpb25fcmVuZGVyIjoiZWFzdHVzMyJ9" data-turbo-transient="true" /><meta name="visitor-hmac" content="ddb455dda2577e69870e7674a94e5c37653d23c67e65b0068933fcde3fdaea02" data-turbo-transient="true" />
 
 
 
@@ -280,10 +280,10 @@
           <span class="js-stale-session-flash-signed-out" hidden>You signed out in another tab or window. <a class="Link--inTextBlock" href="">Reload</a> to refresh your session.</span>
           <span class="js-stale-session-flash-switched" hidden>You switched accounts on another tab or window. <a class="Link--inTextBlock" href="">Reload</a> to refresh your session.</span>
 
-    <button id="icon-button-f51aa8ee-e15d-40dc-ba98-5640f3bca487" aria-labelledby="tooltip-6c0d773a-f258-4807-ad51-b1e1f2181909" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--medium flash-close js-flash-close">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-x Button-visual">
+    <button id="icon-button-cb349897-5ac3-4aa4-8571-7935dfa52ea7" aria-labelledby="tooltip-8477bb35-3190-410c-a9cc-c741ea5aa237" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--medium flash-close js-flash-close">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-x Button-visual">
     <path d="M3.72 3.72a.75.75 0 0 1 1.06 0L8 6.94l3.22-3.22a.749.749 0 0 1 1.275.326.749.749 0 0 1-.215.734L9.06 8l3.22 3.22a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L8 9.06l-3.22 3.22a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042L6.94 8 3.72 4.78a.75.75 0 0 1 0-1.06Z"></path>
 </svg>
-</button><tool-tip id="tooltip-6c0d773a-f258-4807-ad51-b1e1f2181909" for="icon-button-f51aa8ee-e15d-40dc-ba98-5640f3bca487" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Dismiss alert</tool-tip>
+</button><tool-tip id="tooltip-8477bb35-3190-410c-a9cc-c741ea5aa237" for="icon-button-cb349897-5ac3-4aa4-8571-7935dfa52ea7" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Dismiss alert</tool-tip>
 
 
   
